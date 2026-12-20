@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Seq.Apps</id>
+    <version>2023.4.0</version>
+    <authors>Datalust Pty Ltd</authors>
+    <license type="expression">Apache-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/Apache-2.0</licenseUrl>
+    <icon>seq-apps-runtime.png</icon>
+    <projectUrl>https://github.com/datalust/seq-apps-runtime</projectUrl>
+    <description>C# API for Seq creating hosted apps.</description>
+    <tags>seq</tags>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="3.0.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

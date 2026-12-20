@@ -1,0 +1,31 @@
+{
+ "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/seq.apps/2023.4.0.json",
+ "@type": "Package",
+ "catalogEntry": {
+  "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/seq.apps/2023.4.0.json",
+  "@type": "PackageDetails",
+  "id": "Seq.Apps",
+  "version": "2023.4.0",
+  "authors": "DZD Ops",
+  "description": "Seq.Apps",
+  "listed": true,
+  "published": "2026-12-20T00:00:00Z",
+  "packageContent": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/flatcontainer/seq.apps/2023.4.0/seq.apps.2023.4.0.nupkg",
+  "dependencyGroups": [
+   {
+    "@type": "PackageDependencyGroup",
+    "targetFramework": ".NETStandard2.0",
+    "dependencies": [
+     {
+      "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/seq.apps/2023.4.0.json#dep0",
+      "@type": "PackageDependency",
+      "id": "Serilog",
+      "range": "[3.0.1, )"
+     }
+    ]
+   }
+  ]
+ },
+ "packageContent": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/flatcontainer/seq.apps/2023.4.0/seq.apps.2023.4.0.nupkg",
+ "registration": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/seq.apps/index.json"
+}
