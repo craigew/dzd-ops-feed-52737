@@ -2,23 +2,23 @@
  "version": "3.0.0",
  "resources": [
   {
-   "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/flatcontainer/",
+   "@id": "https://craigew.github.io/dzd-ops-feed-52737/flatcontainer/",
    "@type": "PackageBaseAddress/3.0.0"
   },
   {
-   "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/",
+   "@id": "https://craigew.github.io/dzd-ops-feed-52737/registration/",
    "@type": "RegistrationsBaseUrl/3.6.0"
   },
   {
-   "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/",
+   "@id": "https://craigew.github.io/dzd-ops-feed-52737/registration/",
    "@type": "RegistrationsBaseUrl/3.4.0"
   },
   {
-   "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/",
+   "@id": "https://craigew.github.io/dzd-ops-feed-52737/registration/",
    "@type": "RegistrationsBaseUrl/3.0.0"
   },
   {
-   "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/",
+   "@id": "https://craigew.github.io/dzd-ops-feed-52737/registration/",
    "@type": "RegistrationsBaseUrl"
   }
  ]

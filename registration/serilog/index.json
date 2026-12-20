@@ -7,10 +7,10 @@
    "upper": "3.0.1",
    "items": [
     {
-     "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/serilog/3.0.1.json",
+     "@id": "https://craigew.github.io/dzd-ops-feed-52737/registration/serilog/3.0.1.json",
      "@type": "Package",
      "catalogEntry": {
-      "@id": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/serilog/3.0.1.json",
+      "@id": "https://craigew.github.io/dzd-ops-feed-52737/registration/serilog/3.0.1.json",
       "@type": "PackageDetails",
       "id": "Serilog",
       "version": "3.0.1",
@@ -18,7 +18,7 @@
       "description": "Serilog",
       "listed": true,
       "published": "2026-12-20T00:00:00Z",
-      "packageContent": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/flatcontainer/serilog/3.0.1/serilog.3.0.1.nupkg",
+      "packageContent": "https://craigew.github.io/dzd-ops-feed-52737/flatcontainer/serilog/3.0.1/serilog.3.0.1.nupkg",
       "dependencyGroups": [
        {
         "@type": "PackageDependencyGroup",
@@ -32,8 +32,8 @@
        }
       ]
      },
-     "packageContent": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/flatcontainer/serilog/3.0.1/serilog.3.0.1.nupkg",
-     "registration": "https://raw.githubusercontent.com/craigew/dzd-ops-feed-52737/main/registration/serilog/index.json"
+     "packageContent": "https://craigew.github.io/dzd-ops-feed-52737/flatcontainer/serilog/3.0.1/serilog.3.0.1.nupkg",
+     "registration": "https://craigew.github.io/dzd-ops-feed-52737/registration/serilog/index.json"
     }
    ]
   }
